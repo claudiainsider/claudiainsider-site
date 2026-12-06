@@ -1,0 +1,79 @@
+---
+import HubLayout from '../layouts/HubLayout.astro';
+---
+<HubLayout title="Holiday Cards · Claudia Lee, SF Real Estate Insider" description="Add your name and address to Claudia Lee's holiday card list and get the SF Insider newsletter." current="">
+<div class="hub-top holiday">
+  <section class="hub-hero"><div class="wrap g">
+    <div class="intro">
+      <p class="sub terra">Holiday cards</p>
+      <h1>Get on the <em>card list.</em></h1>
+      <div class="rule"></div>
+      <div class="note">
+        <p class="lede">I send holiday cards every year and I'd love to send you one :) Add your name and address here, plus your email so you get the online version too.</p>
+        <img class="sig" src="/contact/wordmark_claudia_black.png" alt="Claudia">
+      </div>
+    </div>
+    <div class="formcard">
+      <form id="holiday-form" name="holiday-cards" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/holiday/">
+        <p hidden><label>Don't fill this out: <input name="bot-field"></label></p>
+        <input type="hidden" name="form-name" value="holiday-cards">
+        <input type="hidden" name="form_source" value="Holiday Cards">
+        <input type="hidden" name="_subject" value="New holiday card list entry">
+        <div class="field"><label for="name">Name</label><input type="text" id="name" name="name" autocomplete="name" required></div>
+        <div class="field"><label for="email">Email</label><input type="email" id="email" name="email" autocomplete="email" required></div>
+        <div class="field"><label for="street">Street address <span>include your unit #</span></label><input type="text" id="street" name="street" autocomplete="address-line1" required></div>
+        <div class="row3">
+          <div class="field"><label for="city">City</label><input type="text" id="city" name="city" autocomplete="address-level2" required></div>
+          <div class="field"><label for="state">State</label><input type="text" id="state" name="state" autocomplete="address-level1" maxlength="2" required></div>
+          <div class="field"><label for="zip">ZIP</label><input type="text" id="zip" name="zip" autocomplete="postal-code" inputmode="numeric" required></div>
+        </div>
+        <button class="btn" type="submit">Add me to the list</button>
+        <p class="fine">Your email also gets you The SF Insider, my monthly newsletter. Unsubscribe anytime.</p>
+      </form>
+      <div class="thanks" id="holiday-thanks" hidden>
+        <p class="sub terra">You're on the list</p>
+        <h2>Thank you, <em>keep an eye on your mailbox.</em></h2>
+        <p>Your card is coming. Happy holidays!</p>
+      </div>
+    </div>
+  </div></section>
+</div>
+</HubLayout>
+<style is:inline>
+.holiday .hub-hero .g{grid-template-columns:.95fr 1.05fr;align-items:stretch;padding-block:clamp(44px,7vh,96px)}
+.holiday .note .lede{margin-bottom:14px}
+.holiday .sig{width:120px;margin-top:6px}
+.formcard{background:#fff;padding:clamp(24px,3vw,40px)}
+.formcard .row3{display:grid;grid-template-columns:1.6fr .7fr 1fr;gap:16px}
+.formcard .field{margin-bottom:16px}
+.formcard label{display:block;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--taupe);margin-bottom:6px}
+.formcard label span{text-transform:none;letter-spacing:0;color:var(--dune);font-size:11px;margin-left:6px}
+.formcard input{width:100%;font-family:var(--sans);font-size:15px;padding:13px 14px;border:1px solid var(--dune);background:var(--linen);color:var(--espresso);border-radius:0;-webkit-appearance:none;appearance:none}
+.formcard input:focus{outline:none;border-color:var(--terracotta)}
+.formcard .btn{border:1px solid var(--terracotta);cursor:pointer;width:auto;margin-top:6px}
+.formcard .fine{font-size:12px;color:var(--taupe);margin-top:16px;font-weight:300}
+.formcard .thanks h2{margin-top:6px}
+.formcard .thanks p{font-weight:300;margin-top:14px;max-width:40ch}
+@media(max-width:900px){
+  .holiday .hub-hero .g{grid-template-columns:1fr;gap:28px}
+  .formcard{margin:0 calc(-1 * var(--gut));padding:28px var(--gut)}
+  .formcard .row3{grid-template-columns:1fr 1fr;gap:0 16px}
+  .formcard .row3 .field:first-child{grid-column:1 / -1}
+  .formcard .btn{width:100%;text-align:center}
+}
+</style>
+<script is:inline>
+(function(){
+  var f=document.getElementById('holiday-form'),t=document.getElementById('holiday-thanks'),W='https://claudia-intake.claudia-6e4.workers.dev';
+  if(!f||!window.fetch)return;
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var b=f.querySelector('button[type=submit]');b.disabled=true;b.textContent='Sending';
+    var fd=new FormData(f);
+    var jobs=[fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(fd).toString()}).then(function(r){if(!r.ok)throw 0;})];
+    jobs.push(fetch(W,{method:'POST',body:fd,headers:{'Accept':'application/json'}}).catch(function(){}));
+    Promise.all(jobs).then(function(){f.hidden=true;t.hidden=false;t.scrollIntoView({block:'nearest'})})
+      .catch(function(){b.disabled=false;b.textContent='Add me to the list';f.submit()});
+  });
+})();
+</script>
