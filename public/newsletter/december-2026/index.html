@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="format-detection" content="telephone=no,date=no,address=no,email=no">
+<meta name="x-apple-disable-message-reformatting">
+<title>The San Francisco Insider — December 2026</title>
+<!--[if mso]><style>body{font-family:'Trebuchet MS',Verdana,sans-serif!important;}h1,h2,h3,.serif{font-family:Georgia,'Times New Roman',serif!important;}</style><![endif]-->
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Nunito+Sans:wght@300;400;600;700&display=swap');
+
+  /* ========================================
+     CLAUDIA INSIDER — BRAND SYSTEM
+     Studio Tatjana Klé · Exact Values Only
+     ======================================== */
+
+  body {
+    margin: 0; padding: 0;
+    background-color: #E8E4D7;
+    font-family: 'Nunito Sans', 'Trebuchet MS', Verdana, sans-serif;
+    color: #5C4C4C;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    -webkit-text-size-adjust: 100%;
+  }
+  * { box-sizing: border-box; }
+  img { display: block; max-width: 100%; border: 0; }
+  a { color: #A14528; text-decoration: none; }
+
+  .wrapper { max-width: 640px; margin: 0 auto; background: #E8E4D7; }
+
+  /* ── HEADER ────────────────────────────── */
+  .header {
+    background: #A14528;
+    padding: 44px 48px 36px;
+  }
+  .header-eyebrow {
+    font-family: 'Nunito Sans', 'Trebuchet MS', Verdana, sans-serif;
+    font-size: 10px;
+    font-weight: 400;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: #E8E4D7;
+    margin: 0 0 14px;
+    opacity: 0.75;
+  }
+  .header-title {
+    font-family: 'Libre Caslon Text', Georgia, 'Times New Roman', serif;
+    font-size: 38px;
+    font-weight: 400;
+    font-style: italic;
+    color: #E8E4D7;
+    margin: 0 0 6px;
+    line-height: 1.1;
+    letter-spacing: -0.01em;
+  }
+  .header-rule {
+    width: 44px;
+    height: 2px;
+    background: #E8E4D7;
+    border: 0;
+    margin: 18px 0;
+  }
+  .header-meta {
+    font-family: 'Nunito Sans', 'Trebuchet MS', Verdana, sans-serif;
+    font-size: 11px;
+    font-weight: 400;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #E8E4D7;
+    margin: 0;
+    opacity: 0.75;
+  }
+
+  /* ── SECTIONS ──────────────────────────── */
+  .section-linen { padding: 44px 48px; background: #E8E4D7; }
+  .section-dune  { padding: 44px 48px; background: #C7B8A3; }
+  .section-dark  { padding: 52px 48px; background: #5C4C4C; color: #E8E4D7; }
+
+  .eyebrow {
+    font-family: 'Nunito Sans', 'Trebuchet MS', Verdana, sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: #A14528;
+    margin: 0 0 14px;
+  }
+  .eyebrow-light {
+    font-family: 'Nunito Sans', 'Trebuchet MS', Verdana, sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: #C7B8A3;
+    margin: 0 0 14px;
+  }
+  .eyebrow-dune {
+    font-family: 'Nunito Sans', 'Trebuchet MS', Verdana, sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: #502E22;
+    margin: 0 0 14px;
+  }
+
+  /* ── TYPOGRAPHY ────────────────────────── */
+  h2 {
+    font-family: 'Libre Caslon Text', Georgia, 'Times New Roman', serif;
+    font-size: 28px;
+    font-weight: 400;
+    color: #502E22;
+    margin: 0 0 20px;
+    line-height: 1.25;
+    letter-spacing: -0.01em;
+  }
+  h3 {
+    font-family: 'Libre Caslon Text', Georgia, 'Times New Roman', serif;
+    font-size: 22px;
+    font-weight: 400;
+    color: #502E22;
+    margin: 28px 0 12px;
+    line-height: 1.25;
+  }
+  h2.on-dark, h3.on-dark { color: #E8E4D7; }
+  h2.on-dune { color: #502E22; }
+
+  p { font-size: 16px; margin: 0 0 16px; line-height: 1.65; }
+  p.on-dark { color: #E8E4D7; }
+  .lead {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #502E22;
+    font-weight: 300;
+  }
+  .source {
+    font-size: 11px;
+    color: #8D624B;
+    margin: 6px 0 0;
+    font-style: italic;
+  }
+
+  /* ── PERSONAL NOTE ─────────────────────── */
+  .note-card {
+    background: transparent;
+    padding: 0;
+    margin: 0 0 8px;
+    border-top: 1px solid #C7B8A3;
+    padding-top: 26px;
+  }
+  .note-card p { color: #5C4C4C; font-size: 16px; line-height: 1.8; margin-bottom: 16px; }
+  .note-card p.greeting { font-family: 'Libre Caslon Text', Georgia, 'Times New Roman', serif; font-size: 28px; line-height: 1.25; color: #502E22; margin-bottom: 20px; }
+  .note-card p:last-child { margin-bottom: 0; }
+  .note-card .sign-off-logo {
+    margin-top: 8px;
+  }
+
+  /* ── DIVIDERS ──────────────────────────── */
+  .rule-accent {
+    border: none;
+    border-top: 2px solid #A14528;
+    margin: 28px 0;
+    width: 44px;
+  }
+  .rule-subtle {
+    border: none;
+    border-top: 1px solid #C7B8A3;
+    margin: 28px 0;
+  }
+
+  /* ── STAT ROW ──────────────────────────── */
+  .stat-strip {
+    background: #502E22;
+    padding: 32px 48px;
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .stat-item { text-align: center; flex: 1; min-width: 120px; }
+  .stat-number {
+    font-family: 'Libre Caslon Text', Georgia, serif;
+    font-size: 36px;
+    font-weight: 400;
+    color: #E8E4D7;
+    margin: 0;
+    line-height: 1.1;
+  }
+  .stat-label {
+    font-family: 'Nunito Sans', 'Trebuchet MS', Verdana, sans-serif;
+    font-size: 9px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #C7B8A3;
+    margin: 8px 0 0;
+    line-height: 1.5;
+  }
+
+  /* ── PULL QUOTE ────────────────────────── */
+  .pull-quote {
+    border-left: 3px solid #A14528;
+    padding: 4px 0 4px 24px;
+    margin: 28px 0;
+    font-family: 'Libre Caslon Text', Georgia, serif;
+    font-style: italic;
+    font-size: 20px;
+    line-height: 1.45;
+    color: #502E22;
+  }
+
+  /* ── CHART BLOCKS ──────────────────────── */
+  .chart-block { margin: 28px 0; }
+  .chart-block img { width: 100%; height: auto; }
+  .chart-takeaway {
+    font-size: 14px;
+    color: #502E22;
+    margin: 0;
+    padding: 14px 18px;
+    background: #C7B8A3;
+    border-left: 3px solid #A14528;
+    line-height: 1.55;
+  }
+  .chart-takeaway-dark {
+    font-size: 14px;
+    color: #E8E4D7;
+    margin: 0;
+    padding: 14px 18px;
+    background: rgba(80,46,34,0.35);
+    border-left: 3px solid #8D624B;
+    line-height: 1.55;
+  }
+
+  /* ── DATA CARDS (dark section) ──────────── */
+  .data-card {
+    padding: 24px 28px;
+    background: rgba(80,46,34,0.3);
+    margin: 20px 0;
+  }
+  .data-card h3 { color: #E8E4D7; margin-top: 0; }
+  .data-card p { color: #E8E4D7; }
+
+  /* ── INFOGRAPHIC TABLE ─────────────────── */
+  .info-table {
+    background: #C7B8A3;
+    padding: 28px;
+    margin: 28px 0;
+  }
+  .info-table-header {
+    text-align: center;
+    margin-bottom: 6px;
+  }
+  .info-hero-stat {
+    font-family: 'Libre Caslon Text', Georgia, serif;
+    font-size: 48px;
+    font-weight: 700;
+    color: #502E22;
+    line-height: 1.1;
+    margin: 0;
+  }
+  .info-hero-sub {
+    font-size: 14px;
+    color: #502E22;
+    margin: 10px auto 4px;
+    max-width: 380px;
+    line-height: 1.5;
+  }
+  .info-source {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #8D624B;
+    text-transform: uppercase;
+    margin: 8px 0 0;
+  }
+  .info-table table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    margin-top: 18px;
+  }
+  .info-table thead tr { border-bottom: 2px solid #E8E4D7; }
+  .info-table th {
+    text-align: left;
+    padding: 6px 8px 6px 0;
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #8D624B;
+    font-weight: 400;
+    text-transform: uppercase;
+  }
+  .info-table th:nth-child(n+2) { text-align: right; padding-left: 8px; padding-right: 8px; }
+  .info-table th:last-child { padding-right: 0; }
+  .info-table td {
+    padding: 10px 8px 10px 0;
+    color: #502E22;
+    border-bottom: 1px solid #E8E4D7;
+  }
+  .info-table td:nth-child(n+2) { text-align: right; padding-left: 8px; padding-right: 8px; }
+  .info-table td:last-child { padding-right: 0; }
+  .info-table td a { color: #A14528; text-decoration: underline; }
+  .highlight { color: #A14528; font-weight: 700; }
+
+  /* ── INSIDER SPOT ──────────────────────── */
+  .spot-photo { width: 100%; height: auto; margin-bottom: 24px; }
+  .spot-meta {
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #8D624B;
+    margin: -12px 0 20px;
+  }
+  .menu-box {
+    background: #502E22;
+    padding: 24px 28px;
+    margin-top: 24px;
+  }
+  .menu-box .eyebrow-menu {
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 9px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: #C7B8A3;
+    margin: 0 0 14px;
+    font-weight: 600;
+  }
+  .menu-box p {
+    margin: 0 0 10px;
+    font-size: 14px;
+    color: #E8E4D7;
+  }
+  .menu-box p:last-child { margin-bottom: 0; }
+  .menu-box a { color: #C7B8A3; text-decoration: underline; }
+
+  /* ── COMING SOON ───────────────────────── */
+  .coming-soon {
+    background: #A14528;
+    padding: 36px;
+    margin: 0;
+  }
+  .coming-soon .eyebrow-cs {
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 9px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: #E8E4D7;
+    opacity: 0.7;
+    margin: 0 0 12px;
+    font-weight: 600;
+  }
+  .coming-soon h3 { color: #E8E4D7; margin: 0 0 14px; font-size: 24px; }
+  a[x-apple-data-detectors], u + .body a, #MessageViewBody a { color: inherit !important; text-decoration: none !important; font-size: inherit !important; font-family: inherit !important; }
+  .coming-soon h3 a, .coming-soon h3 span, .footer .addr, .footer .addr a { color: #E8E4D7 !important; text-decoration: none !important; }
+  .coming-soon p { color: #E8E4D7; font-size: 15px; margin-bottom: 14px; opacity: 0.9; }
+  .coming-soon .specs {
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #E8E4D7;
+    opacity: 0.75;
+    margin: 0;
+  }
+
+  /* ── LISTINGS CAROUSEL ─────────────────── */
+  .listings-bar {
+    background: #502E22;
+    padding: 14px 48px;
+  }
+  .listings-bar h4 {
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 10px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: #C7B8A3;
+    margin: 0;
+    font-weight: 600;
+  }
+  .listing-scroll-wrap {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 12px;
+  }
+  .listing-grid {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 14px;
+    padding: 0 4px;
+  }
+  .listing-grid > a { flex: 0 0 250px; text-decoration: none; color: inherit; display: block; }
+  .listing-card {
+    border: 1px solid #C7B8A3;
+    background: #E8E4D7;
+    overflow: hidden;
+    width: 100%;
+  }
+  .listing-card img { width: 100%; height: 155px; object-fit: cover; }
+  .listing-card-body { padding: 14px 16px; height: 128px; overflow: hidden; }
+  .listing-address {
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #502E22;
+    margin: 0 0 2px;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .listing-city {
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 9px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #8D624B;
+    margin: 0 0 8px;
+    white-space: nowrap;
+  }
+  .listing-specs { font-size: 13px; color: #5C4C4C; margin: 0 0 4px; }
+  .listing-price {
+    font-family: 'Libre Caslon Text', Georgia, serif;
+    font-size: 18px;
+    color: #A14528;
+    margin: 0 0 4px;
+  }
+  .listing-agent { font-size: 11px; color: #8D624B; margin: 0; }
+  .scroll-hint {
+    text-align: center;
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #8D624B;
+    margin: 8px 0 0;
+  }
+
+  /* ── CTA ────────────────────────────────── */
+  .cta-section {
+    background: #C7B8A3;
+    padding: 44px 48px;
+    text-align: center;
+  }
+  .cta-button {
+    display: inline-block;
+    background: #A14528;
+    color: #E8E4D7;
+    font-family: 'Nunito Sans', 'Trebuchet MS', Verdana, sans-serif;
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    text-decoration: none;
+    padding: 16px 36px;
+    font-weight: 600;
+  }
+
+  /* ── SIGNATURE ─────────────────────────── */
+  .signature {
+    padding: 40px 48px;
+    text-align: center;
+    background: #E8E4D7;
+  }
+  .sig-headshot {
+    width: 120px; height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 0 auto 16px;
+    border: 3px solid #C7B8A3;
+  }
+  .sig-name {
+    font-family: 'Libre Caslon Text', Georgia, serif;
+    font-size: 22px;
+    color: #502E22;
+    margin: 0 0 4px;
+    font-style: normal;
+  }
+  .sig-title {
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 9px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: #A14528;
+    margin: 0 0 16px;
+    font-weight: 600;
+  }
+  .sig-contact {
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 13px;
+    color: #5C4C4C;
+    margin: 3px 0;
+  }
+  .sig-contact a { color: #A14528; }
+  .sig-social { margin: 16px 0 0; }
+  .sig-social a { display: inline-block; margin: 0 6px; vertical-align: middle; }
+
+  /* ── FOOTER ────────────────────────────── */
+  .footer {
+    background: #502E22;
+    padding: 28px 48px;
+    text-align: center;
+  }
+  .footer p {
+    font-family: 'Nunito Sans', sans-serif;
+    color: #C7B8A3;
+    font-size: 10px;
+    margin: 0 0 5px;
+    line-height: 1.6;
+    letter-spacing: 0.5px;
+  }
+  .footer a { color: #E8E4D7; text-decoration: underline; }
+
+  /* ── RESPONSIVE ────────────────────────── */
+  @media (max-width: 600px) {
+    .header { padding: 36px 24px 28px; }
+    .header-title { font-size: 30px; }
+    .section-linen, .section-dune, .section-dark { padding: 32px 24px; }
+    .stat-strip { padding: 28px 24px; gap: 12px; }
+    .stat-number { font-size: 28px; }
+    h2 { font-size: 24px; }
+    .listings-bar { padding: 14px 24px; }
+    .listing-grid > a { flex: 0 0 230px; }
+    .cta-section { padding: 36px 24px; }
+    .signature { padding: 32px 24px; }
+    .footer { padding: 24px; }
+    .coming-soon { padding: 28px 24px; }
+    .info-table { padding: 20px; }
+    .note-card { padding: 22px 0 0; }
+    .note-card p.greeting { font-size: 24px; }
+    .menu-box { padding: 20px; }
+  }
+
+  /* ── NOVEMBER ADDITIONS ── */
+  .header-title { font-style: normal; font-size: 40px; margin: 0 0 10px; }
+  .header-meta { letter-spacing: 2px; }
+  .header-sub { font-family: 'Nunito Sans', 'Trebuchet MS', Verdana, sans-serif; font-size: 15px; font-weight: 300; color: #E8E4D7; margin: 0; opacity: 0.9; }
+  .gallery { position: relative; margin: 20px 0 8px; }
+  .gal-track { overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; }
+  .gal-track img { display: block; width: 100%; height: auto; border-radius: 4px; margin: 0 0 12px; }
+  .gal-btn { display: none; position: absolute; top: 42%; width: 40px; height: 40px; border: 0; border-radius: 50%; background: #502E22; color: #E8E4D7; font-size: 22px; line-height: 40px; cursor: pointer; opacity: 0.9; }
+  .gal-prev { left: 10px; } .gal-next { right: 10px; }
+  .gal-count { display: none; position: absolute; right: 12px; bottom: 22px; background: #502E22; color: #E8E4D7; font-family: 'Nunito Sans', sans-serif; font-size: 11px; letter-spacing: 2px; padding: 4px 10px; border-radius: 12px; }
+  @media (max-width: 600px) { .header-title { font-size: 30px; } }
+  /* header v2 */
+  .header { text-align: center; padding: 52px 40px 44px; }
+  .header-eyebrow { margin: 0 0 22px; opacity: 0.8; }
+  .header-title { font-size: 42px; margin: 0; }
+  .header-rule { width: 44px; margin: 24px auto 22px; }
+  .header-sub { font-family: 'Libre Caslon Text', Georgia, 'Times New Roman', serif; font-style: italic; font-size: 18px; font-weight: 400; margin: 0 0 22px; opacity: 1; }
+  .header-meta { letter-spacing: 3px; font-size: 10px; }
+  @media (max-width: 600px) { .header { padding: 40px 20px 34px; } .header-title { font-size: 31px; } .header-sub { font-size: 16px; } }
+</style>
+</head>
+<body>
+
+<div class="wrapper">
+
+  <!-- HEADER -->
+  <div class="header">
+    <p class="header-eyebrow">Issue No. 05 &nbsp;·&nbsp; December 2026</p>
+    <h1 class="header-title">The San Francisco Insider</h1>
+    <hr class="header-rule">
+    <p class="header-sub">A local's monthly notes on SF real estate</p>
+    <p class="header-meta">By Claudia Lee &nbsp;·&nbsp; Vantage Realty</p>
+  </div>
+
+  <!-- FROM MY DESK -->
+  <div class="section-linen">
+    <p class="eyebrow">From My Desk</p>
+    <div class="note-card">
+      <p class="greeting" style="font-family:'Libre Caslon Text', Georgia, 'Times New Roman', serif; font-size:28px; color:#502E22;">Happy Holidays, Insiders!</p>
+      <p>I hope your December is full of warmth, good food and time with the people you love.</p>
+      <p>Rates have been on my mind. Some of you have been looking since last year, and some of you are just starting for 2027. Either way, I believe the homework you do beforehand makes you significantly stronger in this intense market. Preparing early means knowing your max budget and what's affordable to you (they're different). When you're prepared and can act with speed, you're far less likely to run into the ever-looming buyer's remorse. This month's Money Lesson walks through how to get ready to buy a home in San Francisco.</p>
+      <p>When rates go up, it disproportionately hits entry-level buyers, typically $2 million and below, depending on product type. If that's you and you aren't paying all cash, talk to a couple of lenders to understand your options. When borrowing gets more expensive, banks need to open up new avenues to keep it enticing and affordable.</p>
+      <p>Sellers, depending on what you're selling, don't immediately turn down an offer with less than 20% down. Holding out for all cash or a big down payment while rates are up would cut out a large portion of the buyer pool. I believe single-family homes won't feel this as much, given the high competition and extremely limited inventory.</p>
+      <p>If you need a lender, reach out and I'll connect you! Start your financial prep early. Once you're set there, we can move on to the SF market and the finer details of the process.</p>
+    <p>Wishing you a cozy end to the year. See you in 2027!</p>
+      <p class="sign-off" style="font-family:'Libre Caslon Text', Georgia, 'Times New Roman', serif; font-style:italic; font-size:18px; color:#502E22; margin-top:18px;">— Claudia</p>
+    </div>
+  </div>
+
+<!-- STAT STRIP -->
+  <div class="stat-strip">
+    <div class="stat-item">
+      <p class="stat-number">$2.445M</p>
+      <p class="stat-label">SF SFH Median Price · November</p>
+    </div>
+    <div class="stat-item">
+      <p class="stat-number">128%</p>
+      <p class="stat-label">SFH Sale Price vs. Original List</p>
+    </div>
+    <div class="stat-item">
+      <p class="stat-number">280</p>
+      <p class="stat-label">SF Sales Over $5M in 2026</p>
+    </div>
+  </div>
+
+<!-- NUMBERS -->
+  <div class="section-linen">
+    <p class="eyebrow">This Month's Numbers</p>
+    <h2>San Francisco Closes Out 2026 at a Record Pace</h2>
+
+    <p class="lead">November kept the pattern: thin inventory, fast sales and prices far above a year ago. With the year nearly done, the full-year numbers tell the bigger story.</p>
+
+    <p>The median single-family home sold for <strong>$2.445 million</strong> in November, up 31.3% from a year ago. It took a median of just <strong>13 days</strong> to go into contract. The median condo price was <strong>$1.461 million</strong>, up 21.8% year over year and the highest monthly median in the twelve months charted below. Condos went into contract in a median of <strong>18 days</strong>, down from 32 a year ago.</p>
+
+    <p>Inventory is still the story. Active single-family listings fell from 161 in October to <strong>91</strong>, and condos from 405 to <strong>322</strong>. That works out to 0.6 months of supply for houses and 1.7 for condos, far below the four to six months that mark a balanced market.</p>
+
+    <div class="pull-quote">
+      Single-family homes sold for an average of 128% of their original list price in November. A year ago, that number was 117%.
+    </div>
+
+    <p>Condos tell a quieter version of the same story at 110.3% of original list price, up from 101.8% a year ago.</p>
+
+    <hr class="rule-subtle">
+
+    <div class="info-table">
+      <div class="info-table-header">
+        <p class="info-hero-stat">280</p>
+        <p class="info-hero-sub">San Francisco sales over $5 million in 2026 through December 16. That is double all of 2025 and 41% above the previous peak of 199 sales in 2021. Sales at $10 million or more reached 45, up from 24 in 2025.</p>
+        <p class="info-source">Source: Vantage Point · Through December 16, 2026</p>
+      </div>
+      <table>
+        <thead><tr><th>2026 Through Dec 16</th><th>Single-Family</th><th>Condos</th></tr></thead>
+        <tbody>
+          <tr><td>Homes sold</td><td>2,270</td><td>2,475</td></tr>
+          <tr><td>Median price</td><td>$2.118M</td><td>$1.3M</td></tr>
+          <tr><td>Change in median price</td><td class="highlight">+24.6%</td><td class="highlight">+13.1%</td></tr>
+          <tr><td>Price per sq ft</td><td>$1,202</td><td>$1,134</td></tr>
+          <tr><td>Change in price per sq ft</td><td class="highlight">+17.6%</td><td class="highlight">+12.5%</td></tr>
+          <tr><td>Median days on market</td><td>12</td><td>14</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>Condo days on the market were cut in half this year, from 28 to 14, and condo sales are running about 9% above 2025. Even with rates above 7%, buyers kept coming.</p>
+  </div>
+
+<!-- CHARTS -->
+  <div class="section-dune">
+    <p class="eyebrow-dune">The Charts</p>
+    <h2 class="on-dune">What the Data Says</h2>
+
+    <div class="chart-block">
+      <h3 class="on-dune">SF Median Sale Price — Single-Family Homes</h3>
+      <img src="https://claudiainsider.com/newsletter/december-2026/charts/median-price-sfh.png" alt="SF single-family median sale price, December 2025 to November 2026" width="560" style="width:100%;max-width:560px;height:auto;display:block;">
+      <p class="chart-takeaway"><strong>What it means:</strong> The median was $2.445M in November, just under October's $2.5M, the highest month in the year charted. That is $582,500 above November 2025. Medians swing with the mix of homes that sell, so treat one month as a snapshot. The direction is what matters.</p>
+    </div>
+
+    <div class="chart-block">
+      <h3 class="on-dune">SF Median Sale Price — Condos</h3>
+      <img src="https://claudiainsider.com/newsletter/december-2026/charts/median-price-condos.png" alt="SF condo median sale price, December 2025 to November 2026" width="560" style="width:100%;max-width:560px;height:auto;display:block;">
+      <p class="chart-takeaway"><strong>What it means:</strong> The median condo price reached $1.461M in November, up 21.8% from $1.2M a year ago and the highest month in the year charted. After a dip to the low $1.2M range in June, condos have climbed back.</p>
+    </div>
+
+    <div class="chart-block">
+      <h3 class="on-dune">Sale Price vs. Original List Price — SFH vs. Condos</h3>
+      <img src="https://claudiainsider.com/newsletter/december-2026/charts/over-asking.png" alt="Average sale price as a percentage of original list price, single-family homes versus condos" width="560" style="width:100%;max-width:560px;height:auto;display:block;">
+      <p class="chart-takeaway"><strong>What it means:</strong> Single-family homes averaged 127.9% of original list price in November, down slightly from 129.2% in October and well above 116.9% a year ago. Condos averaged 110.3%, down from 111.5% in October and up from 101.8% a year ago.</p>
+    </div>
+
+    <div class="chart-block">
+      <h3 class="on-dune">Months of Supply — SFH vs. Condos</h3>
+      <img src="https://claudiainsider.com/newsletter/december-2026/charts/months-supply.png" alt="Months of supply for single-family homes and condos" width="560" style="width:100%;max-width:560px;height:auto;display:block;">
+      <p class="chart-takeaway"><strong>What it means:</strong> Single-family homes have 0.6 months of supply and condos have 1.7. A balanced market is generally considered four to six months. A year ago the figures were 0.8 and 2.1.</p>
+    </div>
+
+    <div class="chart-block">
+      <h3 class="on-dune">Active Inventory — SFH vs. Condos</h3>
+      <img src="https://claudiainsider.com/newsletter/december-2026/charts/active-inventory.png" alt="Active inventory for single-family homes and condos" width="560" style="width:100%;max-width:560px;height:auto;display:block;">
+      <p class="chart-takeaway"><strong>What it means:</strong> There were 91 active single-family listings and 322 active condo listings in November. That is 25.4% fewer houses than a year ago and 11.3% fewer condos, and down from 161 and 405 in October.</p>
+    </div>
+
+    <div class="chart-block">
+      <h3 class="on-dune">30-Year Fixed Mortgage Rate — Weekly</h3>
+      <img src="https://claudiainsider.com/newsletter/december-2026/charts/mortgage-rates.png" alt="30-year fixed mortgage rate, weekly, early September to December 17, 2026" width="560" style="width:100%;max-width:560px;height:auto;display:block;">
+      <p class="chart-takeaway"><strong>What it means:</strong> Rates climbed from 6.71% in early September to 7.40% in mid-October and have eased to 7.15% as of December 17. On a $1.2M loan, 7.15% costs roughly $354 more per month in principal and interest than 6.71% did in early September, and about $204 less than the October peak.</p>
+    </div>
+
+    <p class="source" style="text-align:center; margin-top:20px;">Sources: SFAR MLS via InfoSparks, San Francisco County, SFARMLS only · Data through November 2026 · Freddie Mac PMMS through December 17</p>
+  </div>
+
+<!-- NATIONAL BACKDROP -->
+  <div class="section-dark">
+    <p class="eyebrow-light">National Backdrop</p>
+    <h2 class="on-dark">The Bigger Picture</h2>
+    <p class="on-dark" style="font-size:15px; opacity:0.85; margin-bottom:28px;">Most of the country is cooling. San Francisco is not. Here is the context for why both can be true.</p>
+
+    <div class="data-card">
+      <h3>Mortgage Rates</h3>
+      <p>The 30-year fixed averaged <strong>7.15%</strong> on December 17, down from 7.23% the week before. The Federal Reserve raised its target range on December 9 to 4.00% to 4.25%, and two more hikes are projected for 2027. Sources: Freddie Mac, Vantage Point.</p>
+    </div>
+
+    <div class="data-card">
+      <h3>A Cooling National Market</h3>
+      <p>Existing-home sales fell <strong>14.7%</strong> from a year ago in November, with a national median price of $409,400. Pending sales fell 18.8%. Source: National Association of REALTORS&reg;.</p>
+    </div>
+
+    <div class="data-card">
+      <h3>The 2027 Outlook</h3>
+      <p>Forecasters do not see much relief. NAR's chief economist, Lawrence Yun, expects a mortgage rate of <strong>6.8%</strong> and flat prices. Fannie Mae projects 0.6% price appreciation and Wells Fargo projects 2%. Source: Vantage Point.</p>
+    </div>
+
+    <div class="data-card">
+      <h3>San Francisco's Rents and Jobs</h3>
+      <p>San Francisco rents are up <strong>22.4%</strong> from a year ago through November, compared with 3.6% statewide and 0.5% nationally. They slipped 1.9% in November to $3,771. Payroll employment rose 1.2% year over year through October, and the state estimates San Francisco added nearly 7,500 residents in the year through July. Sources: Apartment List, Bureau of Labor Statistics, California Department of Finance.</p>
+    </div>
+
+    <div class="data-card">
+      <h3>Office Space and AI</h3>
+      <p>Office vacancy fell from 31.1% to 27.4% in the third quarter, with 12.5 million square feet leased through September. The AI sector's office footprint in San Francisco has reached 9.74 million square feet. Sources: Colliers, Avison Young.</p>
+    </div>
+  </div>
+
+<!-- MONEY LESSON -->
+  <div class="section-linen">
+    <p class="eyebrow">The Money Lesson</p>
+    <h2>Get Buyer-Ready Before the Year Ends</h2>
+
+    <p>Homes are going into contract in about two weeks, so do the prep before you find the one.</p>
+
+    <p><strong>1. Start saving.</strong> 20% down is the strongest position, but not everyone has it, and waiting can leave you chasing the market. In San Francisco, you can put as little as 5% down on a loan up to $1,283,100 in 2027. Know your options.</p>
+    <p><strong>2. Talk to a lender early.</strong> Ask what they check for pre-approval and what fits your situation: W-2, 1099, FHA or down payment assistance.</p>
+    <p><strong>3. Check your credit.</strong> Pull your free reports at annualcreditreport.com and hold off on new debt.</p>
+    <p><strong>4. Know your debt-to-income ratio.</strong> Lenders lean on it heavily.</p>
+    <p><strong>5. Gather your paperwork.</strong> Tax returns, W-2s or 1099s, pay stubs and bank statements.</p>
+    <p><strong>6. Set your real number.</strong> What you can afford is your max offer. What is affordable is the monthly payment you're comfortable with.</p>
+
+    <h3>Something you might not know</h3>
+    <p>Plan on three open tradelines, or lines of credit. Some programs accept two, but a strong income and big down payment don't replace them. Credit inquiries temporarily ding your score, so build them well before you apply.</p>
+
+    <p>Questions about financing? Let me know and I can connect you with a lender.</p>
+
+    <p style="font-size:14px; color:#8D624B; margin-top:24px;"><em>Not legal, tax or financial advice. Requirements vary by lender and program.</em></p>
+  </div>
+
+  <!-- INSIDER SPOT -->
+  <div class="section-linen" style="padding-top:0;">
+    <p class="eyebrow">Insider Spot</p>
+    <h2>T&amp;T Supermarket</h2>
+    <p class="spot-meta">City Center &middot; 2675 Geary Blvd</p>
+    <img class="spot-photo" src="https://claudiainsider.com/newsletter/december-2026/images/tt-haul.jpg" alt="T&amp;T checkout haul with Synear shrimp dumplings, dragon fruit, kabocha squash and durian" width="544" style="width:100%;height:auto;display:block;">
+    <p>Canada's largest Asian grocery chain opened its first San Francisco store on November 5, with a hot food bar, BBQ station, sushi counter and caf&eacute;.</p>
+    <p>I love their hot bar. It's Cantonese banquet quality, but you pick your portions, what you eat first and when the rice shows up. Dishes rotate, and after two visits, my standouts are the braised beef and radish, fried chicken cartilage, and shrimp and snow pea stir fry.</p>
+    <p><strong>Cantonese deli.</strong> So good, especially the crispy pork belly and cumin lamb rib.</p>
+    <p><strong>Frozen Tai Er sauerkraut fish.</strong> Literally one of my favorite restaurants in the Bay. I'm always craving it, even more now that it's cold, and we don't need to drive all the way to San Mateo!</p>
+    <p><strong>Synear frozen dumplings.</strong> I've tried three variations so far and they are all so good!!! They rival Dumpling Home. I am not kidding.</p>
+  </div>
+
+  <!-- NOW LIVE -->
+  <div class="coming-soon">
+    <p class="eyebrow-cs">Now Live</p>
+    <h3 style="color:#E8E4D7 !important;"><span style="color:#E8E4D7 !important; text-decoration:none !important;">Cove on Crescent · 401 Crescent Court #4101, San Francisco</span></h3>
+    <a href="https://claudiainsider.com/listings/401-crescent-ct-4101/" target="_blank" style="display:block;">
+      <img src="https://claudiainsider.com/newsletter/december-2026/images/crescent.jpg" alt="401 Crescent Court #4101, Cove on Crescent, Candlestick Point" width="568" style="width:100%;max-width:568px;height:auto;display:block;margin:0 0 20px;border-radius:4px;">
+    </a>
+    <p>A ground-floor corner unit in a gated Candlestick Point community, with tall ceilings, built-in wood shelving, an updated kitchen with a waterfall peninsula and blue-gray cabinetry, and an extra large private patio facing the garden. The community adds a gym, a dog play area, 24/7 security and a free shuttle to Balboa Park BART, Bayshore Caltrain and SFO.</p>
+    <p class="specs">$515,000 · 1 Bed · 1 Bath · 807 Sq Ft · 1 Deeded Parking Space</p>
+    <p style="font-size:12px; margin:14px 0 0; opacity:0.85;">Square footage per tax records. Buyers to verify. Listed by Claudia Lee and Evi Kantor, Vantage Realty.</p>
+        <p style="margin:22px 0 0;"><a href="https://claudiainsider.com/listings/401-crescent-ct-4101/" target="_blank" class="cta-button" style="display:inline-block;background:#E8E4D7;color:#A14528 !important;font-family:'Nunito Sans','Trebuchet MS',Verdana,sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;text-decoration:none;padding:16px 36px;font-weight:600;"><span style="color:#A14528 !important;">View the Listing Website</span></a></p>
+  </div>
+
+  <!-- CTA -->
+  <div class="cta-section">
+    <p class="eyebrow-dune" style="margin-bottom:20px;">Until Next Month</p>
+    <h2 class="on-dune" style="margin-bottom:12px;">Curious what's possible for you?</h2>
+    <p style="color:#502E22; font-size:16px; margin-bottom:28px;">Buying, selling, or sizing up your financing options. Tell me where you are and I'll walk you through it.</p>
+    <a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0vM_8kHr3bVb7gqtjM3AIxbPF7aUFjaVexVTrVXGjU7yYpXQT1gIBhjmFQ-qlEYHNQjc1Y_qJa" class="cta-button" style="display:inline-block;background:#A14528;color:#E8E4D7 !important;font-family:'Nunito Sans','Trebuchet MS',Verdana,sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;text-decoration:none;padding:16px 36px;font-weight:600;"><span style="color:#E8E4D7 !important;">Grab 20 Minutes With Me &mdash; Free</span></a>
+  </div>
+
+  <!-- SIGNATURE -->
+  <div class="signature">
+    <img src="https://claudiainsider.com/images/claudia-headshot.jpg" alt="Claudia Lee headshot" class="sig-headshot">
+    <p class="sig-name">Claudia Lee</p>
+    <p class="sig-title">REALTOR&reg; &middot; Vantage Realty</p>
+    <p class="sig-contact"><a href="mailto:claudia@claudiainsider.com">claudia@claudiainsider.com</a></p>
+    <p class="sig-contact"><a href="tel:5104590172">510.459.0172</a></p>
+    <p class="sig-contact">DRE #02380540</p>
+    <div class="sig-social">
+      <a href="https://www.instagram.com/claudiainsider/" style="color:#A14528; font-size:12px; letter-spacing:1px; text-transform:uppercase; margin:0 8px;">Instagram</a>
+      <a href="https://www.linkedin.com/in/claudiainsider/" style="color:#A14528; font-size:12px; letter-spacing:1px; text-transform:uppercase; margin:0 8px;">LinkedIn</a>
+      <a href="https://www.youtube.com/@ClaudiaInsider" style="color:#A14528; font-size:12px; letter-spacing:1px; text-transform:uppercase; margin:0 8px;">YouTube</a>
+      <a href="https://www.tiktok.com/@claudiainsider" style="color:#A14528; font-size:12px; letter-spacing:1px; text-transform:uppercase; margin:0 8px;">TikTok</a>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer">
+    <p><strong>Vantage Realty</strong> · <span class="addr" style="color:#C7B8A3 !important; text-decoration:none !important;">1980 Union St, San Francisco, CA 94123</span></p>
+    <p>Brokerage DRE #02223213 · Agent DRE #02380540</p>
+    <p><a href="https://www.claudiainsider.com" style="color:#E8E4D7; text-decoration:underline;">claudiainsider.com</a></p>
+    <p style="margin-top:10px; font-size:9px; line-height:1.7; max-width:480px; margin-left:auto; margin-right:auto;">
+      Equal Housing Opportunity. All information deemed reliable but not guaranteed. This newsletter is for informational purposes only and does not constitute legal, tax, financial, or real estate advice. Data sourced from SFAR MLS via InfoSparks, Freddie Mac, Realtor.com, Redfin, HousingWire, and Keeping Current Matters as of November and December 2026. Claudia Lee is a licensed real estate salesperson affiliated with Vantage Realty.
+    </p>
+    <p style="margin-top:14px;">
+      <a href="*|UNSUB|*" style="margin-right:16px;">Unsubscribe</a>
+      <a href="https://claudiainsider.com/newsletter/december-2026/">View in browser</a>
+    </p>
+  </div>
+
+</div><!-- /.wrapper -->
+<script>
+(function(){
+  var t=document.getElementById('gal-track'); if(!t) return;
+  var imgs=t.querySelectorAll('img'), i=0;
+  var p=document.getElementById('gal-prev'), n=document.getElementById('gal-next'), c=document.getElementById('gal-count');
+  t.style.display='flex'; t.style.scrollBehavior='smooth';
+  for(var k=0;k<imgs.length;k++){ imgs[k].style.flex='0 0 100%'; imgs[k].style.scrollSnapAlign='start'; imgs[k].style.margin='0'; }
+  p.style.display='block'; n.style.display='block'; c.style.display='block';
+  function go(x){ i=(x+imgs.length)%imgs.length; t.scrollTo({left:imgs[i].offsetLeft-t.offsetLeft,behavior:'smooth'}); c.textContent=(i+1)+' / '+imgs.length; }
+  p.onclick=function(){go(i-1)}; n.onclick=function(){go(i+1)};
+  t.addEventListener('scroll',function(){ var j=Math.round(t.scrollLeft/t.clientWidth); if(j!==i&&j>=0&&j<imgs.length){i=j; c.textContent=(i+1)+' / '+imgs.length;} });
+})();
+</script>
+</body>
+</html>
